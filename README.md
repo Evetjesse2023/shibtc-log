@@ -1,0 +1,2 @@
+# shibtc-log
+logo
